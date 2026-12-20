@@ -1,0 +1,13 @@
+{
+  "name": "Calisthenics Duo",
+  "short_name": "Duo Training",
+  "description": "Lịch tập chung, theo dõi buổi tập, tiến bộ và thành tích của hai người.",
+  "start_url": "./index.html",
+  "display": "standalone",
+  "background_color": "#0d1311",
+  "theme_color": "#101714",
+  "icons": [
+    {"src": "icon-192.png", "sizes": "192x192", "type": "image/png", "purpose": "any maskable"},
+    {"src": "icon-512.png", "sizes": "512x512", "type": "image/png", "purpose": "any maskable"}
+  ]
+}
