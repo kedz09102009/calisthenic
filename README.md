@@ -65,3 +65,9 @@ PWA cần được chạy từ HTTPS hoặc localhost, không phải mở trực
 - Chế độ local demo chỉ chia sẻ dữ liệu trong một trình duyệt trên một thiết bị.
 - Để hai điện thoại và máy tính thấy cùng dữ liệu, phải cấu hình Firebase và triển khai lên HTTPS.
 - Đây là bản V1 nền tảng; các tính năng như lịch tập theo tuần, nhắc lịch, chương trình tiến triển kỹ năng nâng cao và xác thực kỷ lục vẫn có thể phát triển tiếp.
+
+## V1.2 – Tự thêm bài tập
+- Trong mục **Bài tập**, chọn **Thêm bài tập** để tạo bài tập riêng.
+- Có thể chọn nhóm: Đẩy, Kéo, Cơ trung tâm, Chân, Linh hoạt, Kỹ năng hoặc Khác.
+- Điền tên, cấp độ, nhóm cơ và mô tả; bài tập mới xuất hiện trong thư viện, danh sách ghi buổi tập và danh sách chọn bài trong lịch tập chung.
+- Bài tập tự tạo hiện được lưu trong bộ nhớ trình duyệt của thiết bị đang dùng. Chưa tự đồng bộ danh sách bài tập tự tạo giữa các thiết bị qua Firebase; cần nâng cấp phần đồng bộ thư viện ở phiên bản tiếp theo.

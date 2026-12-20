@@ -51,12 +51,6 @@ service cloud.firestore {
         allow create: if isMember(duoId) && request.resource.data.uid == request.auth.uid;
         allow update, delete: if isMember(duoId) && resource.data.uid == request.auth.uid;
       }
-
-      // One shared weekly training plan for the two Duo members.
-      match /plans/{planId} {
-        allow read, create, update: if isMember(duoId) && planId == 'shared';
-        allow delete: if false;
-      }
     }
   }
 }
